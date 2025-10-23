@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulatore di Circuiti Logici</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simulatore di Circuiti Logici</h1>
+            <p>Trascina le porte logiche sul canvas, connettile e simula il circuito</p>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <h2>Porte Logiche</h2>
+                <div class="gate-palette">
+                    <button class="gate-btn" data-gate="AND">
+                        <span class="gate-icon">AND</span>
+                    </button>
+                    <button class="gate-btn" data-gate="OR">
+                        <span class="gate-icon">OR</span>
+                    </button>
+                    <button class="gate-btn" data-gate="NOT">
+                        <span class="gate-icon">NOT</span>
+                    </button>
+                    <button class="gate-btn" data-gate="NAND">
+                        <span class="gate-icon">NAND</span>
+                    </button>
+                    <button class="gate-btn" data-gate="NOR">
+                        <span class="gate-icon">NOR</span>
+                    </button>
+                    <button class="gate-btn" data-gate="XOR">
+                        <span class="gate-icon">XOR</span>
+                    </button>
+                    <button class="gate-btn" data-gate="XNOR">
+                        <span class="gate-icon">XNOR</span>
+                    </button>
+                </div>
+
+                <h2>Input/Output</h2>
+                <div class="io-palette">
+                    <button class="gate-btn" data-gate="INPUT">
+                        <span class="gate-icon">INPUT</span>
+                    </button>
+                    <button class="gate-btn" data-gate="OUTPUT">
+                        <span class="gate-icon">OUTPUT</span>
+                    </button>
+                </div>
+
+                <h2>Controlli</h2>
+                <div class="controls">
+                    <button id="simulateBtn" class="control-btn">Simula Circuito</button>
+                    <button id="clearBtn" class="control-btn">Cancella Tutto</button>
+                    <button id="deleteBtn" class="control-btn">Modalità Elimina</button>
+                </div>
+
+                <div class="info">
+                    <h3>Istruzioni:</h3>
+                    <ol>
+                        <li>Clicca su una porta logica per aggiungerla al canvas</li>
+                        <li>Trascina le porte per posizionarle</li>
+                        <li>Clicca su un output e poi su un input per connettere</li>
+                        <li>Clicca sugli input per cambiare il valore (0/1)</li>
+                        <li>Premi "Simula Circuito" per vedere i risultati</li>
+                    </ol>
+                </div>
+            </aside>
+
+            <main class="canvas-area">
+                <canvas id="circuitCanvas"></canvas>
+                <div id="status" class="status-bar">Pronto</div>
+            </main>
+        </div>
+    </div>
+
+    <script src="simulator.js"></script>
+</body>
+</html>
